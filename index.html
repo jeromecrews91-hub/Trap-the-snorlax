@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trap the Snorlax</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <aside class="panel">
+      <h1>Trap the Snorlax</h1>
+      <p>Plant trees to block Snorlax before he reaches the edge.</p>
+
+      <div class="stats">
+        <div><span>Moves</span><b id="moves">0</b></div>
+        <div><span>Trees</span><b id="trees">0</b></div>
+      </div>
+
+      <div id="message">Plant a tree to start.</div>
+      <button id="restart">Restart</button>
+      <p class="hint">Press <b>D</b> to show Snorlax's legal next moves.</p>
+    </aside>
+
+    <section class="game-card">
+      <div id="board"></div>
+    </section>
+  </main>
+
+  <script src="board.js"></script>
+  <script src="pathfinding.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
